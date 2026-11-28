@@ -1,21 +1,5 @@
 [
   {
-    "url": "https://simonwillison.net/2026/Nov/20/levent-alpoge/",
-    "date": "2026-11-21"
-  },
-  {
-    "url": "https://latent.space/p/formal-verification/",
-    "date": "2026-11-21"
-  },
-  {
-    "url": "https://www.technologyreview.com/2026/11/20/1149371/the-download-quest-to-make-minds-immortal/",
-    "date": "2026-11-21"
-  },
-  {
-    "url": "https://arstechnica.com/ai/2026/11/googles-latest-search-page-redesign-drops-the-search-button-adds-ai-sidebar/",
-    "date": "2026-11-21"
-  },
-  {
     "url": "https://anil.recoil.org/notes/software-too-complex-for-humans",
     "date": "2026-11-22"
   },
@@ -186,5 +170,25 @@
   {
     "url": "https://github.com/skeeto/prospero",
     "date": "2026-11-27"
+  },
+  {
+    "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
+    "date": "2026-11-28"
+  },
+  {
+    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "date": "2026-11-28"
+  },
+  {
+    "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+    "date": "2026-11-28"
+  },
+  {
+    "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+    "date": "2026-11-28"
+  },
+  {
+    "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
+    "date": "2026-11-28"
   }
 ]
