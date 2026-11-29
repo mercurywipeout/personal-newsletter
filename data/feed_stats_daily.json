@@ -20966,5 +20966,16 @@
       "dup_count": 0,
       "first_in_cluster_count": 0
     }
+  },
+  "2026-11-29": {
+    "hacker-news-frontpage": {
+      "stories_fetched": 20,
+      "stories_passed": 8,
+      "article_ok": 6,
+      "article_error": 1,
+      "article_blocked": 1,
+      "dup_count": 5,
+      "first_in_cluster_count": 0
+    }
   }
 }

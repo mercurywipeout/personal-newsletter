@@ -1,0 +1,41 @@
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-11-29T21:59:39Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-11-29T21:59:39Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-11-29T21:59:39Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-11-29T21:59:39Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-11-29T21:59:39Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-11-29T21:59:39Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-11-29T21:59:39Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-11-29T21:59:39Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-11-29T21:59:39Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-11-29T21:59:39Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-11-29T21:59:39Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-11-29T21:59:39Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-11-29T21:59:39Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-11-29T21:59:39Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-11-29T21:59:39Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-11-29T21:59:39Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-11-29T21:59:39Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-11-29T21:59:39Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-11-29T21:59:39Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-11-29T21:59:39Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-11-29T21:59:39Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-11-29T21:59:39Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-11-29T21:59:39Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-11-29T21:59:39Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-11-29T21:59:39Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-11-29T21:59:39Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-11-29T21:59:39Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-11-29T21:59:39Z"}
+{"event": "article_ok", "feed_id": "hacker-news-frontpage", "url": "https://www.codevoid.net/ruminations/2026/11/29/software-is-dead.html", "fetch_ms": 296, "extract_ms": 6, "ts": "2026-11-29T21:59:39Z"}
+{"event": "article_error", "feed_id": "hacker-news-frontpage", "url": "https://ifuckinghatesnaps.com", "error": "text_too_short:35", "ts": "2026-11-29T21:59:40Z"}
+{"event": "article_ok", "feed_id": "hacker-news-frontpage", "url": "https://economy.fogpier.com", "fetch_ms": 129, "extract_ms": 19, "ts": "2026-11-29T21:59:40Z"}
+{"event": "article_ok", "feed_id": "hacker-news-frontpage", "url": "https://arclikes.com", "fetch_ms": 1458, "extract_ms": 16, "ts": "2026-11-29T21:59:41Z"}
+{"event": "article_blocked", "feed_id": "hacker-news-frontpage", "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/", "ts": "2026-11-29T21:59:41Z"}
+{"event": "article_ok", "feed_id": "hacker-news-frontpage", "url": "https://ailately.com/articles/chip-smuggling-route-to-china", "fetch_ms": 160, "extract_ms": 17, "ts": "2026-11-29T21:59:41Z"}
+{"event": "article_ok", "feed_id": "hacker-news-frontpage", "url": "https://dynomight.net/thanks-6/", "fetch_ms": 129, "extract_ms": 11, "ts": "2026-11-29T21:59:42Z"}
+{"event": "article_ok", "feed_id": "hacker-news-frontpage", "url": "https://idw-online.de/en/news881452", "fetch_ms": 1146, "extract_ms": 45, "ts": "2026-11-29T21:59:43Z"}
+{"event": "story_duplicate", "feed_id": "hacker-news-frontpage", "url": "https://ifuckinghatesnaps.com/", "ts": "2026-11-29T21:59:43Z"}
+{"event": "story_duplicate", "feed_id": "hacker-news-frontpage", "url": "https://arclikes.com", "ts": "2026-11-29T21:59:43Z"}
+{"event": "story_duplicate", "feed_id": "hacker-news-frontpage", "url": "https://ailately.com/articles/chip-smuggling-route-to-china", "ts": "2026-11-29T21:59:43Z"}
+{"event": "story_duplicate", "feed_id": "hacker-news-frontpage", "url": "https://dynomight.net/thanks-6/", "ts": "2026-11-29T21:59:43Z"}
+{"event": "story_duplicate", "feed_id": "hacker-news-frontpage", "url": "https://idw-online.de/en/news881452", "ts": "2026-11-29T21:59:43Z"}
