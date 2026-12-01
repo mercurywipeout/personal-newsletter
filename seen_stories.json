@@ -1,69 +1,5 @@
 [
   {
-    "url": "https://openai.com/index/introducing-shirudo",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arstechnica.com/ai/2026/11/jensen-huang-reinstated-as-nvidia-ceo-board-chair/",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arxiv.org/abs/2602.20031",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arstechnica.com/tech-policy/2026/11/states-sue-spacex-to-stop-grok-from-generating-child-sex-images-revenge-porn/",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arstechnica.com/reviews/2026/11/review-the-asus-proart-p16-offers-a-glimpse-of-a-future-powered-by-local-ai/",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://simonwillison.net/2026/Nov/23/datasette-charts/",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://github.com/anthropics/formal-math/tree/main/vp-vnp",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://goodhartlabs.com/blog/fable-5-2-tries-less-on-some-hard-tasks-when-a-shortcut-is-available",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://www.technologyreview.com/2026/11/24/1149622/data-centers-natural-gas/",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://news.ycombinator.com/item?id=50634426",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arstechnica.com/ai/2026/11/whats-going-on-with-the-riemann-hypothesis/",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://andlukyane.com/blog/cayley-graphs-and-torchtpu",
-    "date": "2026-11-24"
-  },
-  {
     "url": "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/",
     "date": "2026-11-25"
   },
@@ -178,5 +114,33 @@
   {
     "url": "https://economy.fogpier.com/",
     "date": "2026-11-29"
+  },
+  {
+    "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://blog.cloudflare.com/open-clairic/",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+    "date": "2026-12-01"
   }
 ]
