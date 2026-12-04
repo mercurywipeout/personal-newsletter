@@ -1,29 +1,5 @@
 [
   {
-    "url": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/",
-    "date": "2026-11-27"
-  },
-  {
-    "url": "https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/",
-    "date": "2026-11-27"
-  },
-  {
-    "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
-    "date": "2026-11-27"
-  },
-  {
-    "url": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/",
-    "date": "2026-11-27"
-  },
-  {
-    "url": "https://virtuallyfun.com/2026/11/22/the-ultimate-att-unix-pc-3b1-vm-w-tcp-ip-and-apps/",
-    "date": "2026-11-27"
-  },
-  {
-    "url": "https://github.com/skeeto/prospero",
-    "date": "2026-11-27"
-  },
-  {
     "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
     "date": "2026-11-28"
   },
@@ -138,5 +114,33 @@
   {
     "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
     "date": "2026-12-03"
+  },
+  {
+    "url": "https://github.com/needlestack/lest-c64",
+    "date": "2026-12-04"
+  },
+  {
+    "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+    "date": "2026-12-04"
+  },
+  {
+    "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+    "date": "2026-12-04"
+  },
+  {
+    "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+    "date": "2026-12-04"
+  },
+  {
+    "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+    "date": "2026-12-04"
+  },
+  {
+    "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+    "date": "2026-12-04"
+  },
+  {
+    "url": "https://offlaneai.com/",
+    "date": "2026-12-04"
   }
 ]
