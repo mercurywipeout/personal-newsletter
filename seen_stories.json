@@ -1,25 +1,5 @@
 [
   {
-    "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
-    "date": "2026-11-28"
-  },
-  {
-    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-    "date": "2026-11-28"
-  },
-  {
-    "url": "https://cs.stanford.edu/~knuth/moratorium.html",
-    "date": "2026-11-28"
-  },
-  {
-    "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-    "date": "2026-11-28"
-  },
-  {
-    "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
-    "date": "2026-11-28"
-  },
-  {
     "url": "https://www.codevoid.net/ruminations/2026/11/29/software-is-dead.html",
     "date": "2026-11-29"
   },
@@ -142,5 +122,29 @@
   {
     "url": "https://offlaneai.com/",
     "date": "2026-12-04"
+  },
+  {
+    "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://openai.com/index/expanding-ai-access-california-government",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+    "date": "2026-12-05"
   }
 ]
