@@ -1,17 +1,5 @@
 [
   {
-    "url": "https://www.codevoid.net/ruminations/2026/11/29/software-is-dead.html",
-    "date": "2026-11-29"
-  },
-  {
-    "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
-    "date": "2026-11-29"
-  },
-  {
-    "url": "https://economy.fogpier.com/",
-    "date": "2026-11-29"
-  },
-  {
     "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
     "date": "2026-12-01"
   },
@@ -146,5 +134,29 @@
   {
     "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
     "date": "2026-12-05"
+  },
+  {
+    "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+    "date": "2026-12-06"
+  },
+  {
+    "url": "https://latent.space/p/aisys/",
+    "date": "2026-12-06"
+  },
+  {
+    "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+    "date": "2026-12-06"
+  },
+  {
+    "url": "https://ecdlp.live/",
+    "date": "2026-12-06"
+  },
+  {
+    "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+    "date": "2026-12-06"
+  },
+  {
+    "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+    "date": "2026-12-06"
   }
 ]

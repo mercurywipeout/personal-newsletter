@@ -1,0 +1,57 @@
+{"event": "story_fetched", "feed_id": "simon-willison", "ts": "2026-12-06T22:13:01Z"}
+{"event": "story_fetched", "feed_id": "simon-willison", "ts": "2026-12-06T22:13:01Z"}
+{"event": "story_fetched", "feed_id": "simon-willison", "ts": "2026-12-06T22:13:01Z"}
+{"event": "story_fetched", "feed_id": "latent-space", "ts": "2026-12-06T22:13:01Z"}
+{"event": "story_fetched", "feed_id": "latent-space", "ts": "2026-12-06T22:13:01Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-06T22:13:01Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-06T22:13:01Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-06T22:13:01Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-06T22:13:01Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-06T22:13:01Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-06T22:13:01Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-06T22:13:01Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-06T22:13:01Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-06T22:13:01Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-06T22:13:01Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-06T22:13:01Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-06T22:13:01Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-06T22:13:01Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-06T22:13:01Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-06T22:13:01Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-06T22:13:01Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-06T22:13:01Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-06T22:13:01Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-06T22:13:01Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-06T22:13:01Z"}
+{"event": "story_passed", "feed_id": "simon-willison", "ts": "2026-12-06T22:13:01Z"}
+{"event": "story_passed", "feed_id": "simon-willison", "ts": "2026-12-06T22:13:01Z"}
+{"event": "story_passed", "feed_id": "simon-willison", "ts": "2026-12-06T22:13:01Z"}
+{"event": "story_passed", "feed_id": "latent-space", "ts": "2026-12-06T22:13:01Z"}
+{"event": "story_passed", "feed_id": "latent-space", "ts": "2026-12-06T22:13:01Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-12-06T22:13:01Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-12-06T22:13:01Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-12-06T22:13:01Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-12-06T22:13:01Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-12-06T22:13:01Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-12-06T22:13:01Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-12-06T22:13:01Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-12-06T22:13:01Z"}
+{"event": "article_ok", "feed_id": "latent-space", "url": "https://latent.space/p/aisys/", "fetch_ms": 200, "extract_ms": 28, "ts": "2026-12-06T22:13:01Z"}
+{"event": "article_ok", "feed_id": "simon-willison", "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/", "fetch_ms": 42, "extract_ms": 6, "ts": "2026-12-06T22:13:01Z"}
+{"event": "article_ok", "feed_id": "hacker-news-frontpage", "url": "https://raemond.com/enigma/", "fetch_ms": 92, "extract_ms": 15, "ts": "2026-12-06T22:13:01Z"}
+{"event": "article_blocked", "feed_id": "hacker-news-frontpage", "url": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html", "ts": "2026-12-06T22:13:01Z"}
+{"event": "article_error", "feed_id": "hacker-news-frontpage", "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/", "error": "http_error:401", "ts": "2026-12-06T22:13:01Z"}
+{"event": "article_ok", "feed_id": "hacker-news-frontpage", "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi", "fetch_ms": 63, "extract_ms": 38, "ts": "2026-12-06T22:13:02Z"}
+{"event": "article_ok", "feed_id": "hacker-news-frontpage", "url": "https://vectoral.com/blog/llm-honeypot-network", "fetch_ms": 133, "extract_ms": 10, "ts": "2026-12-06T22:13:02Z"}
+{"event": "article_error", "feed_id": "hacker-news-frontpage", "url": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/", "error": "text_too_short:157", "ts": "2026-12-06T22:13:02Z"}
+{"event": "article_ok", "feed_id": "hacker-news-frontpage", "url": "https://ecdlp.live", "fetch_ms": 75, "extract_ms": 14, "ts": "2026-12-06T22:13:02Z"}
+{"event": "article_ok", "feed_id": "hacker-news-frontpage", "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/", "fetch_ms": 202, "extract_ms": 22, "ts": "2026-12-06T22:13:02Z"}
+{"event": "article_ok", "feed_id": "latent-space", "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/", "fetch_ms": 190, "extract_ms": 17, "ts": "2026-12-06T22:13:03Z"}
+{"event": "article_ok", "feed_id": "simon-willison", "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/", "fetch_ms": 42, "extract_ms": 5, "ts": "2026-12-06T22:13:03Z"}
+{"event": "article_ok", "feed_id": "simon-willison", "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/", "fetch_ms": 12, "extract_ms": 5, "ts": "2026-12-06T22:13:03Z"}
+{"event": "story_duplicate", "feed_id": "simon-willison", "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/", "ts": "2026-12-06T22:13:03Z"}
+{"event": "story_first_in_cluster", "feed_id": "simon-willison", "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/", "ts": "2026-12-06T22:13:03Z"}
+{"event": "story_duplicate", "feed_id": "hacker-news-frontpage", "url": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html", "ts": "2026-12-06T22:13:03Z"}
+{"event": "story_duplicate", "feed_id": "hacker-news-frontpage", "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi", "ts": "2026-12-06T22:13:03Z"}
+{"event": "story_duplicate", "feed_id": "hacker-news-frontpage", "url": "https://vectoral.com/blog/llm-honeypot-network", "ts": "2026-12-06T22:13:03Z"}
+{"event": "story_duplicate", "feed_id": "hacker-news-frontpage", "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/", "ts": "2026-12-06T22:13:03Z"}
