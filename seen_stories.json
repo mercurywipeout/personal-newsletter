@@ -1,33 +1,5 @@
 [
   {
-    "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
-    "date": "2026-12-01"
-  },
-  {
-    "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-    "date": "2026-12-01"
-  },
-  {
-    "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
-    "date": "2026-12-01"
-  },
-  {
-    "url": "https://blog.cloudflare.com/open-clairic/",
-    "date": "2026-12-01"
-  },
-  {
-    "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-    "date": "2026-12-01"
-  },
-  {
-    "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
-    "date": "2026-12-01"
-  },
-  {
-    "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
-    "date": "2026-12-01"
-  },
-  {
     "url": "https://github.com/Vinay-Umrethe/heretic",
     "date": "2026-12-02"
   },
@@ -158,5 +130,33 @@
   {
     "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
     "date": "2026-12-06"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+    "date": "2026-12-08"
+  },
+  {
+    "url": "https://latent.space/p/multiply/",
+    "date": "2026-12-08"
+  },
+  {
+    "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+    "date": "2026-12-08"
+  },
+  {
+    "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+    "date": "2026-12-08"
+  },
+  {
+    "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+    "date": "2026-12-08"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+    "date": "2026-12-08"
+  },
+  {
+    "url": "https://mrbruh.com/zoom/",
+    "date": "2026-12-08"
   }
 ]
