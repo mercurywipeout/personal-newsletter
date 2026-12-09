@@ -1,33 +1,5 @@
 [
   {
-    "url": "https://github.com/Vinay-Umrethe/heretic",
-    "date": "2026-12-02"
-  },
-  {
-    "url": "https://openai.com/index/openai-aws-reinvent-2026",
-    "date": "2026-12-02"
-  },
-  {
-    "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
-    "date": "2026-12-02"
-  },
-  {
-    "url": "https://deepmind.google/models/gemma/cellgemma/",
-    "date": "2026-12-02"
-  },
-  {
-    "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
-    "date": "2026-12-02"
-  },
-  {
-    "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-    "date": "2026-12-02"
-  },
-  {
-    "url": "https://simonwillison.net/2026/Dec/1/ty/",
-    "date": "2026-12-02"
-  },
-  {
     "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
     "date": "2026-12-03"
   },
@@ -158,5 +130,37 @@
   {
     "url": "https://mrbruh.com/zoom/",
     "date": "2026-12-08"
+  },
+  {
+    "url": "https://www.nianticspatial.com/blog/vega",
+    "date": "2026-12-09"
+  },
+  {
+    "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+    "date": "2026-12-09"
+  },
+  {
+    "url": "https://latent.space/p/apify/",
+    "date": "2026-12-09"
+  },
+  {
+    "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+    "date": "2026-12-09"
+  },
+  {
+    "url": "https://openai.com/index/vulnerability-response-with-ai",
+    "date": "2026-12-09"
+  },
+  {
+    "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+    "date": "2026-12-09"
+  },
+  {
+    "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+    "date": "2026-12-09"
+  },
+  {
+    "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+    "date": "2026-12-09"
   }
 ]
