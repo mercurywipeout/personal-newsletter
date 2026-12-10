@@ -1,33 +1,5 @@
 [
   {
-    "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-    "date": "2026-12-03"
-  },
-  {
-    "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-    "date": "2026-12-03"
-  },
-  {
-    "url": "https://simonwillison.net/2026/Dec/2/datasette/",
-    "date": "2026-12-03"
-  },
-  {
-    "url": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/",
-    "date": "2026-12-03"
-  },
-  {
-    "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
-    "date": "2026-12-03"
-  },
-  {
-    "url": "https://openai.com/business/customer-stories/intuit",
-    "date": "2026-12-03"
-  },
-  {
-    "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
-    "date": "2026-12-03"
-  },
-  {
     "url": "https://github.com/needlestack/lest-c64",
     "date": "2026-12-04"
   },
@@ -162,5 +134,37 @@
   {
     "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
     "date": "2026-12-09"
+  },
+  {
+    "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+    "date": "2026-12-10"
+  },
+  {
+    "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+    "date": "2026-12-10"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+    "date": "2026-12-10"
+  },
+  {
+    "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+    "date": "2026-12-10"
+  },
+  {
+    "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
+    "date": "2026-12-10"
+  },
+  {
+    "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+    "date": "2026-12-10"
+  },
+  {
+    "url": "https://github.com/facebookresearch/universal-brain",
+    "date": "2026-12-10"
+  },
+  {
+    "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+    "date": "2026-12-10"
   }
 ]
