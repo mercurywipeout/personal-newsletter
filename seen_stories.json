@@ -1,33 +1,5 @@
 [
   {
-    "url": "https://github.com/needlestack/lest-c64",
-    "date": "2026-12-04"
-  },
-  {
-    "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
-    "date": "2026-12-04"
-  },
-  {
-    "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
-    "date": "2026-12-04"
-  },
-  {
-    "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
-    "date": "2026-12-04"
-  },
-  {
-    "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
-    "date": "2026-12-04"
-  },
-  {
-    "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
-    "date": "2026-12-04"
-  },
-  {
-    "url": "https://offlaneai.com/",
-    "date": "2026-12-04"
-  },
-  {
     "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
     "date": "2026-12-05"
   },
@@ -166,5 +138,37 @@
   {
     "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
     "date": "2026-12-10"
+  },
+  {
+    "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+    "date": "2026-12-11"
+  },
+  {
+    "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+    "date": "2026-12-11"
+  },
+  {
+    "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+    "date": "2026-12-11"
+  },
+  {
+    "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+    "date": "2026-12-11"
+  },
+  {
+    "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+    "date": "2026-12-11"
+  },
+  {
+    "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+    "date": "2026-12-11"
+  },
+  {
+    "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+    "date": "2026-12-11"
+  },
+  {
+    "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+    "date": "2026-12-11"
   }
 ]
