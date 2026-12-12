@@ -1,29 +1,5 @@
 [
   {
-    "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
-    "date": "2026-12-05"
-  },
-  {
-    "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
-    "date": "2026-12-05"
-  },
-  {
-    "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
-    "date": "2026-12-05"
-  },
-  {
-    "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
-    "date": "2026-12-05"
-  },
-  {
-    "url": "https://openai.com/index/expanding-ai-access-california-government",
-    "date": "2026-12-05"
-  },
-  {
-    "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
-    "date": "2026-12-05"
-  },
-  {
     "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
     "date": "2026-12-06"
   },
@@ -170,5 +146,33 @@
   {
     "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
     "date": "2026-12-11"
+  },
+  {
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "date": "2026-12-12"
+  },
+  {
+    "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+    "date": "2026-12-12"
+  },
+  {
+    "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+    "date": "2026-12-12"
+  },
+  {
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "date": "2026-12-12"
+  },
+  {
+    "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+    "date": "2026-12-12"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+    "date": "2026-12-12"
+  },
+  {
+    "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+    "date": "2026-12-12"
   }
 ]
