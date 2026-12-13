@@ -1,29 +1,5 @@
 [
   {
-    "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-    "date": "2026-12-06"
-  },
-  {
-    "url": "https://latent.space/p/aisys/",
-    "date": "2026-12-06"
-  },
-  {
-    "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
-    "date": "2026-12-06"
-  },
-  {
-    "url": "https://ecdlp.live/",
-    "date": "2026-12-06"
-  },
-  {
-    "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
-    "date": "2026-12-06"
-  },
-  {
-    "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
-    "date": "2026-12-06"
-  },
-  {
     "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
     "date": "2026-12-08"
   },
@@ -174,5 +150,33 @@
   {
     "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
     "date": "2026-12-12"
+  },
+  {
+    "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+    "date": "2026-12-13"
+  },
+  {
+    "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+    "date": "2026-12-13"
+  },
+  {
+    "url": "https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/",
+    "date": "2026-12-13"
+  },
+  {
+    "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+    "date": "2026-12-13"
+  },
+  {
+    "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+    "date": "2026-12-13"
+  },
+  {
+    "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
+    "date": "2026-12-13"
+  },
+  {
+    "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+    "date": "2026-12-13"
   }
 ]
