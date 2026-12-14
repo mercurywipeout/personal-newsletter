@@ -1,0 +1,49 @@
+{"event": "story_fetched", "feed_id": "simon-willison", "ts": "2026-12-14T05:24:20Z"}
+{"event": "story_fetched", "feed_id": "simon-willison", "ts": "2026-12-14T05:24:20Z"}
+{"event": "story_fetched", "feed_id": "simon-willison", "ts": "2026-12-14T05:24:20Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-14T05:24:20Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-14T05:24:20Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-14T05:24:20Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-14T05:24:20Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-14T05:24:20Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-14T05:24:20Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-14T05:24:20Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-14T05:24:20Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-14T05:24:20Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-14T05:24:20Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-14T05:24:20Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-14T05:24:20Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-14T05:24:20Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-14T05:24:20Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-14T05:24:20Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-14T05:24:20Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-14T05:24:20Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-14T05:24:20Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-14T05:24:20Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-14T05:24:20Z"}
+{"event": "story_passed", "feed_id": "simon-willison", "ts": "2026-12-14T05:24:20Z"}
+{"event": "story_passed", "feed_id": "simon-willison", "ts": "2026-12-14T05:24:20Z"}
+{"event": "story_passed", "feed_id": "simon-willison", "ts": "2026-12-14T05:24:20Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-12-14T05:24:20Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-12-14T05:24:20Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-12-14T05:24:20Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-12-14T05:24:20Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-12-14T05:24:20Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-12-14T05:24:20Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-12-14T05:24:20Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-12-14T05:24:20Z"}
+{"event": "article_ok", "feed_id": "hacker-news-frontpage", "url": "https://www.unionleader.com/news/nation-world/mit-professors-envision-a-new-university-to-address-engineer-shortage-f1597b57", "fetch_ms": 89, "extract_ms": 18, "ts": "2026-12-14T05:24:20Z"}
+{"event": "article_ok", "feed_id": "hacker-news-frontpage", "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/", "fetch_ms": 300, "extract_ms": 9, "ts": "2026-12-14T05:24:20Z"}
+{"event": "article_ok", "feed_id": "hacker-news-frontpage", "url": "https://colo.to/vtv.html", "fetch_ms": 126, "extract_ms": 61, "ts": "2026-12-14T05:24:20Z"}
+{"event": "article_ok", "feed_id": "hacker-news-frontpage", "url": "https://blood-lang.org", "fetch_ms": 169, "extract_ms": 53, "ts": "2026-12-14T05:24:20Z"}
+{"event": "article_ok", "feed_id": "hacker-news-frontpage", "url": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/", "fetch_ms": 58, "extract_ms": 3, "ts": "2026-12-14T05:24:21Z"}
+{"event": "article_error", "feed_id": "hacker-news-frontpage", "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431", "error": "extraction_failed", "ts": "2026-12-14T05:24:21Z"}
+{"event": "article_ok", "feed_id": "hacker-news-frontpage", "url": "https://stass.github.io/webcadr/", "fetch_ms": 45, "extract_ms": 18, "ts": "2026-12-14T05:24:21Z"}
+{"event": "article_ok", "feed_id": "simon-willison", "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/", "fetch_ms": 36, "extract_ms": 4, "ts": "2026-12-14T05:24:21Z"}
+{"event": "article_ok", "feed_id": "hacker-news-frontpage", "url": "https://vurt.org/articles/leaving-canonical/", "fetch_ms": 767, "extract_ms": 11, "ts": "2026-12-14T05:24:22Z"}
+{"event": "article_ok", "feed_id": "simon-willison", "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/", "fetch_ms": 22, "extract_ms": 14, "ts": "2026-12-14T05:24:22Z"}
+{"event": "article_ok", "feed_id": "simon-willison", "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/", "fetch_ms": 30, "extract_ms": 4, "ts": "2026-12-14T05:24:22Z"}
+{"event": "story_duplicate", "feed_id": "hacker-news-frontpage", "url": "https://colo.to/vtv.html", "ts": "2026-12-14T05:24:22Z"}
+{"event": "story_duplicate", "feed_id": "hacker-news-frontpage", "url": "https://blood-lang.org/", "ts": "2026-12-14T05:24:22Z"}
+{"event": "story_duplicate", "feed_id": "hacker-news-frontpage", "url": "https://stass.github.io/webcadr/", "ts": "2026-12-14T05:24:22Z"}
+{"event": "story_first_in_cluster", "feed_id": "hacker-news-frontpage", "url": "https://vurt.org/articles/leaving-canonical/", "ts": "2026-12-14T05:24:22Z"}
