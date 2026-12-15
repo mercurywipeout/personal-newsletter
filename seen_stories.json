@@ -1,33 +1,5 @@
 [
   {
-    "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://latent.space/p/multiply/",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://mrbruh.com/zoom/",
-    "date": "2026-12-08"
-  },
-  {
     "url": "https://www.nianticspatial.com/blog/vega",
     "date": "2026-12-09"
   },
@@ -206,5 +178,37 @@
   {
     "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
     "date": "2026-12-14"
+  },
+  {
+    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+    "date": "2026-12-15"
+  },
+  {
+    "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+    "date": "2026-12-15"
+  },
+  {
+    "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+    "date": "2026-12-15"
+  },
+  {
+    "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+    "date": "2026-12-15"
+  },
+  {
+    "url": "https://github.com/ds-kimi/keytremor",
+    "date": "2026-12-15"
+  },
+  {
+    "url": "https://openai.com/index/preserving-human-understanding",
+    "date": "2026-12-15"
+  },
+  {
+    "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+    "date": "2026-12-15"
+  },
+  {
+    "url": "https://openai.com/index/meet-skydive",
+    "date": "2026-12-15"
   }
 ]
