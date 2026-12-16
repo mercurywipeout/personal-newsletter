@@ -104,3 +104,118 @@
 {"event": "story_duplicate", "feed_id": "openai-news", "url": "https://openai.com/index/norad-tracks-santa-2026", "ts": "2026-12-16T07:15:53Z"}
 {"event": "story_duplicate", "feed_id": "mit-tech-review", "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/", "ts": "2026-12-16T07:15:53Z"}
 {"event": "story_first_in_cluster", "feed_id": "mit-tech-review", "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/", "ts": "2026-12-16T07:15:53Z"}
+{"event": "story_fetched", "feed_id": "simon-willison", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_fetched", "feed_id": "simon-willison", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_fetched", "feed_id": "simon-willison", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_fetched", "feed_id": "simon-willison", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_fetched", "feed_id": "simon-willison", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_fetched", "feed_id": "simon-willison", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_fetched", "feed_id": "simon-willison", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_fetched", "feed_id": "the-github-blog", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_fetched", "feed_id": "hugging-face-blog", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_fetched", "feed_id": "hugging-face-blog", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_fetched", "feed_id": "hugging-face-blog", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_fetched", "feed_id": "hugging-face-blog", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_fetched", "feed_id": "hugging-face-blog", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_fetched", "feed_id": "google-deepmind-news", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_fetched", "feed_id": "google-deepmind-news", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_fetched", "feed_id": "google-deepmind-news", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_fetched", "feed_id": "google-deepmind-news", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_fetched", "feed_id": "openai-news", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_fetched", "feed_id": "openai-news", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_fetched", "feed_id": "openai-news", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_fetched", "feed_id": "ars-technica-ai", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_fetched", "feed_id": "ars-technica-ai", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_fetched", "feed_id": "ars-technica-ai", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_fetched", "feed_id": "ars-technica-ai", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_fetched", "feed_id": "mit-tech-review", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_fetched", "feed_id": "mit-tech-review", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_fetched", "feed_id": "mit-tech-review", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_fetched", "feed_id": "mit-tech-review", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_fetched", "feed_id": "mit-tech-review", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_fetched", "feed_id": "mit-tech-review", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_fetched", "feed_id": "latent-space", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_passed", "feed_id": "simon-willison", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_passed", "feed_id": "simon-willison", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_passed", "feed_id": "simon-willison", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_passed", "feed_id": "simon-willison", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_passed", "feed_id": "simon-willison", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_passed", "feed_id": "simon-willison", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_passed", "feed_id": "simon-willison", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_passed", "feed_id": "the-github-blog", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_passed", "feed_id": "openai-news", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_passed", "feed_id": "openai-news", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_passed", "feed_id": "openai-news", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_passed", "feed_id": "ars-technica-ai", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_passed", "feed_id": "ars-technica-ai", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_passed", "feed_id": "ars-technica-ai", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_passed", "feed_id": "ars-technica-ai", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_passed", "feed_id": "mit-tech-review", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_passed", "feed_id": "mit-tech-review", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_passed", "feed_id": "mit-tech-review", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_passed", "feed_id": "mit-tech-review", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_passed", "feed_id": "mit-tech-review", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_passed", "feed_id": "mit-tech-review", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_passed", "feed_id": "latent-space", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-12-16T22:28:46Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-12-16T22:28:46Z"}
+{"event": "article_ok", "feed_id": "simon-willison", "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/", "fetch_ms": 38, "extract_ms": 6, "ts": "2026-12-16T22:28:47Z"}
+{"event": "article_ok", "feed_id": "hacker-news-frontpage", "url": "https://opencode.ai/status/", "fetch_ms": 362, "extract_ms": 1436, "ts": "2026-12-16T22:28:48Z"}
+{"event": "article_ok", "feed_id": "hacker-news-frontpage", "url": "https://dev.meta.ai/models/muse-ember", "fetch_ms": 578, "extract_ms": 285, "ts": "2026-12-16T22:28:49Z"}
+{"event": "article_ok", "feed_id": "hacker-news-frontpage", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/", "fetch_ms": 251, "extract_ms": 19, "ts": "2026-12-16T22:28:49Z"}
+{"event": "article_ok", "feed_id": "hacker-news-frontpage", "url": "https://www.ownyourphone.org", "fetch_ms": 1034, "extract_ms": 25, "ts": "2026-12-16T22:28:51Z"}
+{"event": "article_error", "feed_id": "hacker-news-frontpage", "url": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html", "error": "fetch_error:HTTPSConnectionPool(host='lists.x.org', port=443): Max retries exceeded with url: /archives/xorg-announce/2026-December/003775.html (Caused by ConnectTimeoutError(<HTTPSConnection(host='lists.x.org', ", "ts": "2026-12-16T22:29:32Z"}
+{"event": "article_ok", "feed_id": "hacker-news-frontpage", "url": "https://github.com/ClickHouse/ClickHouse/pull/140426", "fetch_ms": 1682, "extract_ms": 161, "ts": "2026-12-16T22:29:34Z"}
+{"event": "article_ok", "feed_id": "hacker-news-frontpage", "url": "https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further", "fetch_ms": 465, "extract_ms": 8, "ts": "2026-12-16T22:29:34Z"}
+{"event": "article_ok", "feed_id": "hacker-news-frontpage", "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/", "fetch_ms": 211, "extract_ms": 16, "ts": "2026-12-16T22:29:34Z"}
+{"event": "article_ok", "feed_id": "ars-technica-ai", "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/", "fetch_ms": 331, "extract_ms": 17, "ts": "2026-12-16T22:29:35Z"}
+{"event": "article_ok", "feed_id": "ars-technica-ai", "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/", "fetch_ms": 98, "extract_ms": 17, "ts": "2026-12-16T22:29:35Z"}
+{"event": "article_ok", "feed_id": "the-github-blog", "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/", "fetch_ms": 40, "extract_ms": 15, "ts": "2026-12-16T22:29:35Z"}
+{"event": "article_ok", "feed_id": "simon-willison", "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/", "fetch_ms": 51, "extract_ms": 4, "ts": "2026-12-16T22:29:35Z"}
+{"event": "article_ok", "feed_id": "mit-tech-review", "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/", "fetch_ms": 69, "extract_ms": 15, "ts": "2026-12-16T22:29:35Z"}
+{"event": "article_ok", "feed_id": "mit-tech-review", "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/", "fetch_ms": 16, "extract_ms": 13, "ts": "2026-12-16T22:29:35Z"}
+{"event": "article_ok", "feed_id": "mit-tech-review", "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/", "fetch_ms": 12, "extract_ms": 11, "ts": "2026-12-16T22:29:35Z"}
+{"event": "article_ok", "feed_id": "ars-technica-ai", "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/", "fetch_ms": 58, "extract_ms": 16, "ts": "2026-12-16T22:29:35Z"}
+{"event": "article_ok", "feed_id": "simon-willison", "url": "https://simonwillison.net/2026/Dec/16/datasette/", "fetch_ms": 15, "extract_ms": 4, "ts": "2026-12-16T22:29:35Z"}
+{"event": "article_ok", "feed_id": "openai-news", "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw", "fetch_ms": 222, "extract_ms": 29, "ts": "2026-12-16T22:29:35Z"}
+{"event": "article_ok", "feed_id": "openai-news", "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews", "fetch_ms": 267, "extract_ms": 30, "ts": "2026-12-16T22:29:36Z"}
+{"event": "story_duplicate", "feed_id": "hacker-news-frontpage", "url": "https://dev.meta.ai/models/muse-ember", "ts": "2026-12-16T22:29:36Z"}
+{"event": "story_duplicate", "feed_id": "hacker-news-frontpage", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/", "ts": "2026-12-16T22:29:36Z"}
+{"event": "story_duplicate", "feed_id": "hacker-news-frontpage", "url": "https://www.ownyourphone.org/", "ts": "2026-12-16T22:29:36Z"}
+{"event": "story_duplicate", "feed_id": "hacker-news-frontpage", "url": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html", "ts": "2026-12-16T22:29:36Z"}
+{"event": "story_duplicate", "feed_id": "hacker-news-frontpage", "url": "https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further", "ts": "2026-12-16T22:29:36Z"}
+{"event": "story_duplicate", "feed_id": "mit-tech-review", "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/", "ts": "2026-12-16T22:29:36Z"}
+{"event": "story_duplicate", "feed_id": "mit-tech-review", "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/", "ts": "2026-12-16T22:29:36Z"}
+{"event": "story_duplicate", "feed_id": "mit-tech-review", "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/", "ts": "2026-12-16T22:29:36Z"}
+{"event": "story_duplicate", "feed_id": "simon-willison", "url": "https://simonwillison.net/2026/Dec/16/datasette/", "ts": "2026-12-16T22:29:36Z"}
+{"event": "story_duplicate", "feed_id": "latent-space", "url": "https://latent.space/p/harbor/", "ts": "2026-12-16T22:29:36Z"}
+{"event": "story_duplicate", "feed_id": "simon-willison", "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/", "ts": "2026-12-16T22:29:36Z"}
+{"event": "story_duplicate", "feed_id": "mit-tech-review", "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/", "ts": "2026-12-16T22:29:36Z"}
+{"event": "story_duplicate", "feed_id": "simon-willison", "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/", "ts": "2026-12-16T22:29:36Z"}
+{"event": "story_first_in_cluster", "feed_id": "simon-willison", "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/", "ts": "2026-12-16T22:29:36Z"}
