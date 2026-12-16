@@ -1,37 +1,5 @@
 [
   {
-    "url": "https://www.nianticspatial.com/blog/vega",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://latent.space/p/apify/",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://simonwillison.net/2026/Dec/8/earshot/",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://openai.com/index/vulnerability-response-with-ai",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
-    "date": "2026-12-09"
-  },
-  {
     "url": "https://openai.com/index/violence-interventions-in-chatgpt",
     "date": "2026-12-10"
   },
@@ -210,5 +178,37 @@
   {
     "url": "https://openai.com/index/meet-skydive",
     "date": "2026-12-15"
+  },
+  {
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://openintelligence.foundation/protect-open-models/",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+    "date": "2026-12-16"
   }
 ]
