@@ -1,37 +1,5 @@
 [
   {
-    "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-    "date": "2026-12-10"
-  },
-  {
-    "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
-    "date": "2026-12-10"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-    "date": "2026-12-10"
-  },
-  {
-    "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
-    "date": "2026-12-10"
-  },
-  {
-    "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
-    "date": "2026-12-10"
-  },
-  {
-    "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
-    "date": "2026-12-10"
-  },
-  {
-    "url": "https://github.com/facebookresearch/universal-brain",
-    "date": "2026-12-10"
-  },
-  {
-    "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
-    "date": "2026-12-10"
-  },
-  {
     "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
     "date": "2026-12-11"
   },
@@ -238,5 +206,37 @@
   {
     "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
     "date": "2026-12-16"
+  },
+  {
+    "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+    "date": "2026-12-17"
+  },
+  {
+    "url": "https://www.economist.com/science-and-technology/2026/12/16/a-newly-discovered-material-superconducts-at-a-record-breaking-0c",
+    "date": "2026-12-17"
+  },
+  {
+    "url": "https://mistral.ai/news/mistral-5/",
+    "date": "2026-12-17"
+  },
+  {
+    "url": "https://blog.rust-lang.org/2026/12/17/Rustup-1.29.4/",
+    "date": "2026-12-17"
+  },
+  {
+    "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
+    "date": "2026-12-17"
+  },
+  {
+    "url": "https://openai.com/index/global-post-election-report",
+    "date": "2026-12-17"
+  },
+  {
+    "url": "https://www.anthropic.com/conjectures",
+    "date": "2026-12-17"
+  },
+  {
+    "url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+    "date": "2026-12-17"
   }
 ]
