@@ -1,33 +1,5 @@
 [
   {
-    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-    "date": "2026-12-12"
-  },
-  {
-    "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
-    "date": "2026-12-12"
-  },
-  {
-    "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
-    "date": "2026-12-12"
-  },
-  {
-    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-    "date": "2026-12-12"
-  },
-  {
-    "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
-    "date": "2026-12-12"
-  },
-  {
-    "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-    "date": "2026-12-12"
-  },
-  {
-    "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
-    "date": "2026-12-12"
-  },
-  {
     "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
     "date": "2026-12-13"
   },
@@ -234,5 +206,33 @@
   {
     "url": "https://openai.com/index/how-we-built-intelligent-ui",
     "date": "2026-12-18"
+  },
+  {
+    "url": "https://news.ycombinator.com/item?id=50968353",
+    "date": "2026-12-19"
+  },
+  {
+    "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+    "date": "2026-12-19"
+  },
+  {
+    "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+    "date": "2026-12-19"
+  },
+  {
+    "url": "https://latent.space/p/atlassian/",
+    "date": "2026-12-19"
+  },
+  {
+    "url": "https://openai.com/index/human-oversight-of-ai-research",
+    "date": "2026-12-19"
+  },
+  {
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "date": "2026-12-19"
+  },
+  {
+    "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+    "date": "2026-12-19"
   }
 ]
