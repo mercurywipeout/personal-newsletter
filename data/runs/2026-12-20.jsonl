@@ -1,0 +1,46 @@
+{"event": "story_fetched", "feed_id": "simon-willison", "ts": "2026-12-20T18:59:44Z"}
+{"event": "story_fetched", "feed_id": "simon-willison", "ts": "2026-12-20T18:59:44Z"}
+{"event": "story_fetched", "feed_id": "sebastian-raschka", "ts": "2026-12-20T18:59:44Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-20T18:59:44Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-20T18:59:44Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-20T18:59:44Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-20T18:59:44Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-20T18:59:44Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-20T18:59:44Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-20T18:59:44Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-20T18:59:44Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-20T18:59:44Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-20T18:59:44Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-20T18:59:44Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-20T18:59:44Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-20T18:59:44Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-20T18:59:44Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-20T18:59:44Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-20T18:59:44Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-20T18:59:44Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-20T18:59:44Z"}
+{"event": "story_passed", "feed_id": "simon-willison", "ts": "2026-12-20T18:59:44Z"}
+{"event": "story_passed", "feed_id": "simon-willison", "ts": "2026-12-20T18:59:44Z"}
+{"event": "story_passed", "feed_id": "sebastian-raschka", "ts": "2026-12-20T18:59:44Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-12-20T18:59:44Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-12-20T18:59:44Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-12-20T18:59:44Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-12-20T18:59:44Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-12-20T18:59:44Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-12-20T18:59:44Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-12-20T18:59:44Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-12-20T18:59:44Z"}
+{"event": "article_ok", "feed_id": "hacker-news-frontpage", "url": "https://github.com/deepseek-ai/3fs", "fetch_ms": 170, "extract_ms": 36, "ts": "2026-12-20T18:59:44Z"}
+{"event": "article_ok", "feed_id": "hacker-news-frontpage", "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug", "fetch_ms": 226, "extract_ms": 24, "ts": "2026-12-20T18:59:44Z"}
+{"event": "article_ok", "feed_id": "hacker-news-frontpage", "url": "https://luxir.org", "fetch_ms": 122, "extract_ms": 18, "ts": "2026-12-20T18:59:45Z"}
+{"event": "article_ok", "feed_id": "hacker-news-frontpage", "url": "https://loderunner2099.techpique.com", "fetch_ms": 137, "extract_ms": 6, "ts": "2026-12-20T18:59:45Z"}
+{"event": "article_ok", "feed_id": "hacker-news-frontpage", "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html", "fetch_ms": 353, "extract_ms": 9, "ts": "2026-12-20T18:59:45Z"}
+{"event": "article_ok", "feed_id": "hacker-news-frontpage", "url": "https://geohot.github.io/blog/jekyll/update/2026/12/20/its-already-too-late.html", "fetch_ms": 88, "extract_ms": 3, "ts": "2026-12-20T18:59:45Z"}
+{"event": "article_error", "feed_id": "hacker-news-frontpage", "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf", "error": "extraction_failed", "ts": "2026-12-20T18:59:47Z"}
+{"event": "article_ok", "feed_id": "simon-willison", "url": "https://simonwillison.net/2026/Dec/19/datasette-io/", "fetch_ms": 61, "extract_ms": 4, "ts": "2026-12-20T18:59:47Z"}
+{"event": "article_ok", "feed_id": "simon-willison", "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/", "fetch_ms": 52, "extract_ms": 3, "ts": "2026-12-20T18:59:47Z"}
+{"event": "article_ok", "feed_id": "sebastian-raschka", "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4", "fetch_ms": 93, "extract_ms": 26, "ts": "2026-12-20T18:59:47Z"}
+{"event": "story_duplicate", "feed_id": "hacker-news-frontpage", "url": "https://luxir.org/", "ts": "2026-12-20T18:59:47Z"}
+{"event": "story_duplicate", "feed_id": "hacker-news-frontpage", "url": "https://loderunner2099.techpique.com", "ts": "2026-12-20T18:59:47Z"}
+{"event": "story_duplicate", "feed_id": "hacker-news-frontpage", "url": "https://twitter.com/IndieGameJoe/status/2134655237818294442", "ts": "2026-12-20T18:59:47Z"}
+{"event": "story_duplicate", "feed_id": "hacker-news-frontpage", "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf", "ts": "2026-12-20T18:59:47Z"}
