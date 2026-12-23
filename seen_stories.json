@@ -1,65 +1,5 @@
 [
   {
-    "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
-    "date": "2026-12-16"
-  },
-  {
-    "url": "https://openai.com/index/dynamic-weird-machine-programming",
-    "date": "2026-12-16"
-  },
-  {
-    "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
-    "date": "2026-12-16"
-  },
-  {
-    "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
-    "date": "2026-12-16"
-  },
-  {
-    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-    "date": "2026-12-16"
-  },
-  {
-    "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
-    "date": "2026-12-16"
-  },
-  {
-    "url": "https://openintelligence.foundation/protect-open-models/",
-    "date": "2026-12-16"
-  },
-  {
-    "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
-    "date": "2026-12-16"
-  },
-  {
-    "url": "https://github.com/ClickHouse/ClickHouse/pull/140426",
-    "date": "2026-12-16"
-  },
-  {
-    "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
-    "date": "2026-12-16"
-  },
-  {
-    "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
-    "date": "2026-12-16"
-  },
-  {
-    "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
-    "date": "2026-12-16"
-  },
-  {
-    "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
-    "date": "2026-12-16"
-  },
-  {
-    "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-    "date": "2026-12-16"
-  },
-  {
-    "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-    "date": "2026-12-16"
-  },
-  {
     "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
     "date": "2026-12-17"
   },
@@ -234,5 +174,33 @@
   {
     "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
     "date": "2026-12-22"
+  },
+  {
+    "url": "https://openai.com/index/animating-worlds",
+    "date": "2026-12-23"
+  },
+  {
+    "url": "https://latent.space/p/openai-agentic-modes/",
+    "date": "2026-12-23"
+  },
+  {
+    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+    "date": "2026-12-23"
+  },
+  {
+    "url": "https://latent.space/p/ainews-openhands-micro1/",
+    "date": "2026-12-23"
+  },
+  {
+    "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+    "date": "2026-12-23"
+  },
+  {
+    "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+    "date": "2026-12-23"
+  },
+  {
+    "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+    "date": "2026-12-23"
   }
 ]
