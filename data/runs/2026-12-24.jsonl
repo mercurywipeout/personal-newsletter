@@ -1,0 +1,32 @@
+{"event": "story_fetched", "feed_id": "simon-willison", "ts": "2026-12-24T20:26:16Z"}
+{"event": "story_fetched", "feed_id": "ars-technica-ai", "ts": "2026-12-24T20:26:16Z"}
+{"event": "story_fetched", "feed_id": "mit-tech-review", "ts": "2026-12-24T20:26:16Z"}
+{"event": "story_fetched", "feed_id": "mit-tech-review", "ts": "2026-12-24T20:26:16Z"}
+{"event": "story_fetched", "feed_id": "mit-tech-review", "ts": "2026-12-24T20:26:16Z"}
+{"event": "story_fetched", "feed_id": "mit-tech-review", "ts": "2026-12-24T20:26:16Z"}
+{"event": "story_fetched", "feed_id": "mit-tech-review", "ts": "2026-12-24T20:26:16Z"}
+{"event": "story_fetched", "feed_id": "mit-tech-review", "ts": "2026-12-24T20:26:16Z"}
+{"event": "story_fetched", "feed_id": "latent-space", "ts": "2026-12-24T20:26:16Z"}
+{"event": "story_fetched", "feed_id": "latent-space", "ts": "2026-12-24T20:26:16Z"}
+{"event": "story_fetched", "feed_id": "rust-blog", "ts": "2026-12-24T20:26:16Z"}
+{"event": "story_passed", "feed_id": "simon-willison", "ts": "2026-12-24T20:26:16Z"}
+{"event": "story_passed", "feed_id": "ars-technica-ai", "ts": "2026-12-24T20:26:16Z"}
+{"event": "story_passed", "feed_id": "mit-tech-review", "ts": "2026-12-24T20:26:16Z"}
+{"event": "story_passed", "feed_id": "mit-tech-review", "ts": "2026-12-24T20:26:16Z"}
+{"event": "story_passed", "feed_id": "mit-tech-review", "ts": "2026-12-24T20:26:16Z"}
+{"event": "story_passed", "feed_id": "mit-tech-review", "ts": "2026-12-24T20:26:16Z"}
+{"event": "story_passed", "feed_id": "mit-tech-review", "ts": "2026-12-24T20:26:16Z"}
+{"event": "story_passed", "feed_id": "mit-tech-review", "ts": "2026-12-24T20:26:16Z"}
+{"event": "story_passed", "feed_id": "latent-space", "ts": "2026-12-24T20:26:16Z"}
+{"event": "story_passed", "feed_id": "latent-space", "ts": "2026-12-24T20:26:16Z"}
+{"event": "story_passed", "feed_id": "rust-blog", "ts": "2026-12-24T20:26:16Z"}
+{"event": "article_ok", "feed_id": "latent-space", "url": "https://latent.space/p/greptile/", "fetch_ms": 122, "extract_ms": 12, "ts": "2026-12-24T20:26:16Z"}
+{"event": "article_ok", "feed_id": "mit-tech-review", "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/", "fetch_ms": 272, "extract_ms": 17, "ts": "2026-12-24T20:26:17Z"}
+{"event": "article_ok", "feed_id": "latent-space", "url": "https://latent.space/p/ainews-agent-oversight/", "fetch_ms": 90, "extract_ms": 43, "ts": "2026-12-24T20:26:17Z"}
+{"event": "article_ok", "feed_id": "rust-blog", "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/", "fetch_ms": 175, "extract_ms": 10, "ts": "2026-12-24T20:26:17Z"}
+{"event": "article_ok", "feed_id": "simon-willison", "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/", "fetch_ms": 46, "extract_ms": 3, "ts": "2026-12-24T20:26:17Z"}
+{"event": "article_ok", "feed_id": "mit-tech-review", "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/", "fetch_ms": 50, "extract_ms": 11, "ts": "2026-12-24T20:26:17Z"}
+{"event": "article_ok", "feed_id": "mit-tech-review", "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/", "fetch_ms": 46, "extract_ms": 9, "ts": "2026-12-24T20:26:17Z"}
+{"event": "article_ok", "feed_id": "ars-technica-ai", "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/", "fetch_ms": 464, "extract_ms": 13, "ts": "2026-12-24T20:26:18Z"}
+{"event": "story_duplicate", "feed_id": "mit-tech-review", "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/", "ts": "2026-12-24T20:26:18Z"}
+{"event": "story_duplicate", "feed_id": "mit-tech-review", "url": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/", "ts": "2026-12-24T20:26:18Z"}

@@ -1,37 +1,5 @@
 [
   {
-    "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://www.economist.com/science-and-technology/2026/12/16/a-newly-discovered-material-superconducts-at-a-record-breaking-0c",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://mistral.ai/news/mistral-5/",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://blog.rust-lang.org/2026/12/17/Rustup-1.29.4/",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://openai.com/index/global-post-election-report",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://www.anthropic.com/conjectures",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
-    "date": "2026-12-17"
-  },
-  {
     "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
     "date": "2026-12-18"
   },
@@ -202,5 +170,25 @@
   {
     "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
     "date": "2026-12-23"
+  },
+  {
+    "url": "https://latent.space/p/greptile/",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://latent.space/p/ainews-agent-oversight/",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+    "date": "2026-12-24"
   }
 ]
