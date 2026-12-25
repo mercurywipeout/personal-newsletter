@@ -1,33 +1,5 @@
 [
   {
-    "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-    "date": "2026-12-18"
-  },
-  {
-    "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
-    "date": "2026-12-18"
-  },
-  {
-    "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-    "date": "2026-12-18"
-  },
-  {
-    "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-    "date": "2026-12-18"
-  },
-  {
-    "url": "https://latent.space/p/databricks-unity-ontology/",
-    "date": "2026-12-18"
-  },
-  {
-    "url": "https://project-elyx.github.io/ATor/",
-    "date": "2026-12-18"
-  },
-  {
-    "url": "https://openai.com/index/how-we-built-intelligent-ui",
-    "date": "2026-12-18"
-  },
-  {
     "url": "https://news.ycombinator.com/item?id=50968353",
     "date": "2026-12-19"
   },
@@ -190,5 +162,29 @@
   {
     "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
     "date": "2026-12-24"
+  },
+  {
+    "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+    "date": "2026-12-25"
+  },
+  {
+    "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+    "date": "2026-12-25"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+    "date": "2026-12-25"
+  },
+  {
+    "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
+    "date": "2026-12-25"
+  },
+  {
+    "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+    "date": "2026-12-25"
+  },
+  {
+    "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+    "date": "2026-12-25"
   }
 ]
