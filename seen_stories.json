@@ -1,33 +1,5 @@
 [
   {
-    "url": "https://news.ycombinator.com/item?id=50968353",
-    "date": "2026-12-19"
-  },
-  {
-    "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-    "date": "2026-12-19"
-  },
-  {
-    "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-    "date": "2026-12-19"
-  },
-  {
-    "url": "https://latent.space/p/atlassian/",
-    "date": "2026-12-19"
-  },
-  {
-    "url": "https://openai.com/index/human-oversight-of-ai-research",
-    "date": "2026-12-19"
-  },
-  {
-    "url": "https://openai.com/index/introducing-gpt-live-1-2",
-    "date": "2026-12-19"
-  },
-  {
-    "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-    "date": "2026-12-19"
-  },
-  {
     "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
     "date": "2026-12-20"
   },
@@ -186,5 +158,29 @@
   {
     "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
     "date": "2026-12-25"
+  },
+  {
+    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "date": "2026-12-26"
+  },
+  {
+    "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+    "date": "2026-12-26"
+  },
+  {
+    "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+    "date": "2026-12-26"
+  },
+  {
+    "url": "https://ianbarber.blog/2026/12/26/why-doesnt-the-compiler-do-that/",
+    "date": "2026-12-26"
+  },
+  {
+    "url": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
+    "date": "2026-12-26"
+  },
+  {
+    "url": "https://news.ycombinator.com/item?id=51063238",
+    "date": "2026-12-26"
   }
 ]

@@ -22591,5 +22591,25 @@
       "dup_count": 2,
       "first_in_cluster_count": 0
     }
+  },
+  "2026-12-26": {
+    "simon-willison": {
+      "stories_fetched": 3,
+      "stories_passed": 3,
+      "article_ok": 3,
+      "article_error": 0,
+      "article_blocked": 0,
+      "dup_count": 0,
+      "first_in_cluster_count": 1
+    },
+    "hacker-news-frontpage": {
+      "stories_fetched": 20,
+      "stories_passed": 8,
+      "article_ok": 7,
+      "article_error": 0,
+      "article_blocked": 0,
+      "dup_count": 3,
+      "first_in_cluster_count": 0
+    }
   }
 }
