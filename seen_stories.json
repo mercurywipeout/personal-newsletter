@@ -1,29 +1,5 @@
 [
   {
-    "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
-    "date": "2026-12-20"
-  },
-  {
-    "url": "https://github.com/deepseek-ai/3fs",
-    "date": "2026-12-20"
-  },
-  {
-    "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
-    "date": "2026-12-20"
-  },
-  {
-    "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
-    "date": "2026-12-20"
-  },
-  {
-    "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
-    "date": "2026-12-20"
-  },
-  {
-    "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
-    "date": "2026-12-20"
-  },
-  {
     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
     "date": "2026-12-21"
   },
@@ -182,5 +158,33 @@
   {
     "url": "https://news.ycombinator.com/item?id=51063238",
     "date": "2026-12-26"
+  },
+  {
+    "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+    "date": "2026-12-27"
+  },
+  {
+    "url": "http://chunkofcoal.com/posts/gpu-json/",
+    "date": "2026-12-27"
+  },
+  {
+    "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+    "date": "2026-12-27"
+  },
+  {
+    "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+    "date": "2026-12-27"
+  },
+  {
+    "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
+    "date": "2026-12-27"
+  },
+  {
+    "url": "https://latent.space/p/goodfire-2/",
+    "date": "2026-12-27"
+  },
+  {
+    "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+    "date": "2026-12-27"
   }
 ]
