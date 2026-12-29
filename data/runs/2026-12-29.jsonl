@@ -57,3 +57,21 @@
 {"event": "story_duplicate", "feed_id": "hacker-news-frontpage", "url": "https://github.com/LayoutXML/Umber-Finch-check", "ts": "2026-12-29T00:01:38Z"}
 {"event": "story_duplicate", "feed_id": "ars-technica", "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/", "ts": "2026-12-29T00:01:38Z"}
 {"event": "story_first_in_cluster", "feed_id": "mit-tech-review", "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/", "ts": "2026-12-29T00:01:38Z"}
+{"event": "story_fetched", "feed_id": "simon-willison", "ts": "2026-12-29T21:41:41Z"}
+{"event": "story_fetched", "feed_id": "ars-technica", "ts": "2026-12-29T21:41:41Z"}
+{"event": "story_fetched", "feed_id": "the-github-blog", "ts": "2026-12-29T21:41:41Z"}
+{"event": "story_fetched", "feed_id": "mit-tech-review", "ts": "2026-12-29T21:41:41Z"}
+{"event": "story_fetched", "feed_id": "mit-tech-review", "ts": "2026-12-29T21:41:41Z"}
+{"event": "story_fetched", "feed_id": "latent-space", "ts": "2026-12-29T21:41:41Z"}
+{"event": "story_passed", "feed_id": "simon-willison", "ts": "2026-12-29T21:41:41Z"}
+{"event": "story_passed", "feed_id": "ars-technica", "ts": "2026-12-29T21:41:41Z"}
+{"event": "story_passed", "feed_id": "the-github-blog", "ts": "2026-12-29T21:41:41Z"}
+{"event": "story_passed", "feed_id": "mit-tech-review", "ts": "2026-12-29T21:41:41Z"}
+{"event": "story_passed", "feed_id": "mit-tech-review", "ts": "2026-12-29T21:41:41Z"}
+{"event": "story_passed", "feed_id": "latent-space", "ts": "2026-12-29T21:41:41Z"}
+{"event": "article_ok", "feed_id": "simon-willison", "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/", "fetch_ms": 49, "extract_ms": 14, "ts": "2026-12-29T21:41:41Z"}
+{"event": "article_ok", "feed_id": "the-github-blog", "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/", "fetch_ms": 64, "extract_ms": 18, "ts": "2026-12-29T21:41:41Z"}
+{"event": "article_ok", "feed_id": "mit-tech-review", "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/", "fetch_ms": 113, "extract_ms": 24, "ts": "2026-12-29T21:41:41Z"}
+{"event": "article_ok", "feed_id": "mit-tech-review", "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/", "fetch_ms": 14, "extract_ms": 19, "ts": "2026-12-29T21:41:41Z"}
+{"event": "article_ok", "feed_id": "latent-space", "url": "https://latent.space/p/ainews-declaude/", "fetch_ms": 136, "extract_ms": 40, "ts": "2026-12-29T21:41:41Z"}
+{"event": "article_ok", "feed_id": "ars-technica", "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/", "fetch_ms": 399, "extract_ms": 25, "ts": "2026-12-29T21:41:42Z"}

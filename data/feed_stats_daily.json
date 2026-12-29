@@ -22661,36 +22661,36 @@
       "first_in_cluster_count": 0
     },
     "ars-technica": {
-      "stories_fetched": 1,
-      "stories_passed": 1,
-      "article_ok": 1,
+      "stories_fetched": 2,
+      "stories_passed": 2,
+      "article_ok": 2,
       "article_error": 0,
       "article_blocked": 0,
       "dup_count": 1,
       "first_in_cluster_count": 0
     },
     "the-github-blog": {
-      "stories_fetched": 1,
-      "stories_passed": 1,
-      "article_ok": 1,
-      "article_error": 0,
-      "article_blocked": 0,
-      "dup_count": 0,
-      "first_in_cluster_count": 0
-    },
-    "mit-tech-review": {
       "stories_fetched": 2,
       "stories_passed": 2,
       "article_ok": 2,
       "article_error": 0,
       "article_blocked": 0,
       "dup_count": 0,
+      "first_in_cluster_count": 0
+    },
+    "mit-tech-review": {
+      "stories_fetched": 4,
+      "stories_passed": 4,
+      "article_ok": 4,
+      "article_error": 0,
+      "article_blocked": 0,
+      "dup_count": 0,
       "first_in_cluster_count": 1
     },
     "latent-space": {
-      "stories_fetched": 1,
-      "stories_passed": 1,
-      "article_ok": 1,
+      "stories_fetched": 2,
+      "stories_passed": 2,
+      "article_ok": 2,
       "article_error": 0,
       "article_blocked": 0,
       "dup_count": 0,
@@ -22703,6 +22703,15 @@
       "article_error": 1,
       "article_blocked": 0,
       "dup_count": 5,
+      "first_in_cluster_count": 0
+    },
+    "simon-willison": {
+      "stories_fetched": 1,
+      "stories_passed": 1,
+      "article_ok": 1,
+      "article_error": 0,
+      "article_blocked": 0,
+      "dup_count": 0,
       "first_in_cluster_count": 0
     }
   }
