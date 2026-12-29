@@ -1,0 +1,59 @@
+{"event": "story_fetched", "feed_id": "google-deepmind-news", "ts": "2026-12-29T00:01:34Z"}
+{"event": "story_fetched", "feed_id": "ars-technica", "ts": "2026-12-29T00:01:34Z"}
+{"event": "story_fetched", "feed_id": "the-github-blog", "ts": "2026-12-29T00:01:34Z"}
+{"event": "story_fetched", "feed_id": "mit-tech-review", "ts": "2026-12-29T00:01:34Z"}
+{"event": "story_fetched", "feed_id": "mit-tech-review", "ts": "2026-12-29T00:01:34Z"}
+{"event": "story_fetched", "feed_id": "latent-space", "ts": "2026-12-29T00:01:34Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-29T00:01:34Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-29T00:01:34Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-29T00:01:34Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-29T00:01:34Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-29T00:01:34Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-29T00:01:34Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-29T00:01:34Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-29T00:01:34Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-29T00:01:34Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-29T00:01:34Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-29T00:01:34Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-29T00:01:34Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-29T00:01:34Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-29T00:01:34Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-29T00:01:34Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-29T00:01:34Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-29T00:01:34Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-29T00:01:34Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-29T00:01:34Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-29T00:01:34Z"}
+{"event": "story_passed", "feed_id": "ars-technica", "ts": "2026-12-29T00:01:34Z"}
+{"event": "story_passed", "feed_id": "the-github-blog", "ts": "2026-12-29T00:01:34Z"}
+{"event": "story_passed", "feed_id": "mit-tech-review", "ts": "2026-12-29T00:01:34Z"}
+{"event": "story_passed", "feed_id": "mit-tech-review", "ts": "2026-12-29T00:01:34Z"}
+{"event": "story_passed", "feed_id": "latent-space", "ts": "2026-12-29T00:01:34Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-12-29T00:01:34Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-12-29T00:01:34Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-12-29T00:01:34Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-12-29T00:01:34Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-12-29T00:01:34Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-12-29T00:01:34Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-12-29T00:01:34Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-12-29T00:01:34Z"}
+{"event": "article_ok", "feed_id": "hacker-news-frontpage", "url": "https://www.petervijeh.com/projects/cuba-strike", "fetch_ms": 206, "extract_ms": 14, "ts": "2026-12-29T00:01:35Z"}
+{"event": "article_ok", "feed_id": "hacker-news-frontpage", "url": "https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent", "fetch_ms": 365, "extract_ms": 36, "ts": "2026-12-29T00:01:35Z"}
+{"event": "article_ok", "feed_id": "hacker-news-frontpage", "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm", "fetch_ms": 153, "extract_ms": 23, "ts": "2026-12-29T00:01:35Z"}
+{"event": "article_ok", "feed_id": "hacker-news-frontpage", "url": "https://media.ccc.de/v/40c3-2800-breaking-aes-for-the-price-of-a-kebab-diy-side-channel-power-analysis-without-a-chipwhisperer", "fetch_ms": 1405, "extract_ms": 13, "ts": "2026-12-29T00:01:37Z"}
+{"event": "article_ok", "feed_id": "hacker-news-frontpage", "url": "https://github.com/facebookresearch/stem-fission", "fetch_ms": 240, "extract_ms": 43, "ts": "2026-12-29T00:01:37Z"}
+{"event": "article_error", "feed_id": "hacker-news-frontpage", "url": "https://edison-land.github.io/fraude/?lang=en", "error": "extraction_failed", "ts": "2026-12-29T00:01:37Z"}
+{"event": "article_ok", "feed_id": "hacker-news-frontpage", "url": "https://lamaterial.com/p/x2-six-flags-investigation", "fetch_ms": 155, "extract_ms": 30, "ts": "2026-12-29T00:01:37Z"}
+{"event": "article_ok", "feed_id": "hacker-news-frontpage", "url": "https://github.com/LayoutXML/Umber-Finch-check", "fetch_ms": 36, "extract_ms": 35, "ts": "2026-12-29T00:01:37Z"}
+{"event": "article_ok", "feed_id": "the-github-blog", "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/", "fetch_ms": 138, "extract_ms": 17, "ts": "2026-12-29T00:01:37Z"}
+{"event": "article_ok", "feed_id": "latent-space", "url": "https://latent.space/p/ai-media-2026/", "fetch_ms": 151, "extract_ms": 23, "ts": "2026-12-29T00:01:38Z"}
+{"event": "article_ok", "feed_id": "ars-technica", "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/", "fetch_ms": 267, "extract_ms": 32, "ts": "2026-12-29T00:01:38Z"}
+{"event": "article_ok", "feed_id": "mit-tech-review", "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/", "fetch_ms": 116, "extract_ms": 20, "ts": "2026-12-29T00:01:38Z"}
+{"event": "article_ok", "feed_id": "mit-tech-review", "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/", "fetch_ms": 20, "extract_ms": 18, "ts": "2026-12-29T00:01:38Z"}
+{"event": "story_duplicate", "feed_id": "hacker-news-frontpage", "url": "https://www.petervijeh.com/projects/cuba-strike", "ts": "2026-12-29T00:01:38Z"}
+{"event": "story_duplicate", "feed_id": "hacker-news-frontpage", "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm", "ts": "2026-12-29T00:01:38Z"}
+{"event": "story_duplicate", "feed_id": "hacker-news-frontpage", "url": "https://edison-land.github.io/fraude/?lang=en", "ts": "2026-12-29T00:01:38Z"}
+{"event": "story_duplicate", "feed_id": "hacker-news-frontpage", "url": "https://lamaterial.com/p/x2-six-flags-investigation", "ts": "2026-12-29T00:01:38Z"}
+{"event": "story_duplicate", "feed_id": "hacker-news-frontpage", "url": "https://github.com/LayoutXML/Umber-Finch-check", "ts": "2026-12-29T00:01:38Z"}
+{"event": "story_duplicate", "feed_id": "ars-technica", "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/", "ts": "2026-12-29T00:01:38Z"}
+{"event": "story_first_in_cluster", "feed_id": "mit-tech-review", "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/", "ts": "2026-12-29T00:01:38Z"}

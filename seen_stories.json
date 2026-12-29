@@ -1,69 +1,5 @@
 [
   {
-    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-    "date": "2026-12-21"
-  },
-  {
-    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-    "date": "2026-12-21"
-  },
-  {
-    "url": "https://openai.com/index/voyager",
-    "date": "2026-12-21"
-  },
-  {
-    "url": "https://google.github.io/GNM/",
-    "date": "2026-12-21"
-  },
-  {
-    "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
-    "date": "2026-12-21"
-  },
-  {
-    "url": "https://support.apple.com/en-us/150285",
-    "date": "2026-12-21"
-  },
-  {
-    "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
-    "date": "2026-12-21"
-  },
-  {
-    "url": "https://commontraces.org/",
-    "date": "2026-12-21"
-  },
-  {
-    "url": "https://github.com/lone-lang/lone",
-    "date": "2026-12-22"
-  },
-  {
-    "url": "https://openai.com/index/openai-safety-cases-update",
-    "date": "2026-12-22"
-  },
-  {
-    "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
-    "date": "2026-12-22"
-  },
-  {
-    "url": "https://openai.com/index/chatgpt-financial-services-updates",
-    "date": "2026-12-22"
-  },
-  {
-    "url": "https://codeberg.org/forgejo/forgejo/commit/c22889bd39944392f81d00c0c02f348f86350047",
-    "date": "2026-12-22"
-  },
-  {
-    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-    "date": "2026-12-22"
-  },
-  {
-    "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-    "date": "2026-12-22"
-  },
-  {
-    "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
-    "date": "2026-12-22"
-  },
-  {
     "url": "https://openai.com/index/animating-worlds",
     "date": "2026-12-23"
   },
@@ -186,5 +122,29 @@
   {
     "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
     "date": "2026-12-27"
+  },
+  {
+    "url": "https://github.com/facebookresearch/stem-fission",
+    "date": "2026-12-29"
+  },
+  {
+    "url": "https://latent.space/p/ai-media-2026/",
+    "date": "2026-12-29"
+  },
+  {
+    "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+    "date": "2026-12-29"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+    "date": "2026-12-29"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+    "date": "2026-12-29"
+  },
+  {
+    "url": "https://media.ccc.de/v/40c3-2800-breaking-aes-for-the-price-of-a-kebab-diy-side-channel-power-analysis-without-a-chipwhisperer",
+    "date": "2026-12-29"
   }
 ]
