@@ -1,33 +1,5 @@
 [
   {
-    "url": "https://openai.com/index/animating-worlds",
-    "date": "2026-12-23"
-  },
-  {
-    "url": "https://latent.space/p/openai-agentic-modes/",
-    "date": "2026-12-23"
-  },
-  {
-    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-    "date": "2026-12-23"
-  },
-  {
-    "url": "https://latent.space/p/ainews-openhands-micro1/",
-    "date": "2026-12-23"
-  },
-  {
-    "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-    "date": "2026-12-23"
-  },
-  {
-    "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
-    "date": "2026-12-23"
-  },
-  {
-    "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-    "date": "2026-12-23"
-  },
-  {
     "url": "https://latent.space/p/greptile/",
     "date": "2026-12-24"
   },
@@ -166,5 +138,33 @@
   {
     "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
     "date": "2026-12-29"
+  },
+  {
+    "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+    "date": "2026-12-30"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.40127",
+    "date": "2026-12-30"
+  },
+  {
+    "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+    "date": "2026-12-30"
+  },
+  {
+    "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+    "date": "2026-12-30"
+  },
+  {
+    "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+    "date": "2026-12-30"
+  },
+  {
+    "url": "https://latent.space/p/dailygram/",
+    "date": "2026-12-30"
+  },
+  {
+    "url": "https://csrc.nist.gov/projects/crypto-transitions",
+    "date": "2026-12-30"
   }
 ]
