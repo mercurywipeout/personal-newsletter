@@ -1,0 +1,60 @@
+{"event": "story_fetched", "feed_id": "the-github-blog", "ts": "2026-12-31T21:09:50Z"}
+{"event": "story_fetched", "feed_id": "mit-tech-review", "ts": "2026-12-31T21:09:50Z"}
+{"event": "story_fetched", "feed_id": "mit-tech-review", "ts": "2026-12-31T21:09:50Z"}
+{"event": "story_fetched", "feed_id": "mit-tech-review", "ts": "2026-12-31T21:09:50Z"}
+{"event": "story_fetched", "feed_id": "mit-tech-review", "ts": "2026-12-31T21:09:50Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-31T21:09:50Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-31T21:09:50Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-31T21:09:50Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-31T21:09:50Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-31T21:09:50Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-31T21:09:50Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-31T21:09:50Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-31T21:09:50Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-31T21:09:50Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-31T21:09:50Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-31T21:09:50Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-31T21:09:50Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-31T21:09:50Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-31T21:09:50Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-31T21:09:50Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-31T21:09:50Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-31T21:09:50Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-31T21:09:50Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-31T21:09:50Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2026-12-31T21:09:50Z"}
+{"event": "story_fetched", "feed_id": "latent-space", "ts": "2026-12-31T21:09:50Z"}
+{"event": "story_fetched", "feed_id": "latent-space", "ts": "2026-12-31T21:09:50Z"}
+{"event": "story_fetched", "feed_id": "sebastian-raschka", "ts": "2026-12-31T21:09:50Z"}
+{"event": "story_passed", "feed_id": "the-github-blog", "ts": "2026-12-31T21:09:50Z"}
+{"event": "story_passed", "feed_id": "mit-tech-review", "ts": "2026-12-31T21:09:50Z"}
+{"event": "story_passed", "feed_id": "mit-tech-review", "ts": "2026-12-31T21:09:50Z"}
+{"event": "story_passed", "feed_id": "mit-tech-review", "ts": "2026-12-31T21:09:50Z"}
+{"event": "story_passed", "feed_id": "mit-tech-review", "ts": "2026-12-31T21:09:50Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-12-31T21:09:50Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-12-31T21:09:50Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-12-31T21:09:50Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-12-31T21:09:50Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-12-31T21:09:50Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-12-31T21:09:50Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-12-31T21:09:50Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2026-12-31T21:09:50Z"}
+{"event": "story_passed", "feed_id": "latent-space", "ts": "2026-12-31T21:09:50Z"}
+{"event": "story_passed", "feed_id": "latent-space", "ts": "2026-12-31T21:09:50Z"}
+{"event": "story_passed", "feed_id": "sebastian-raschka", "ts": "2026-12-31T21:09:50Z"}
+{"event": "article_ok", "feed_id": "hacker-news-frontpage", "url": "https://spacexsi.com/news/grok-5", "fetch_ms": 310, "extract_ms": 37, "ts": "2026-12-31T21:09:51Z"}
+{"event": "article_error", "feed_id": "hacker-news-frontpage", "url": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_%28002%29.pdf", "error": "extraction_failed", "ts": "2026-12-31T21:09:52Z"}
+{"event": "article_blocked", "feed_id": "hacker-news-frontpage", "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent", "ts": "2026-12-31T21:09:52Z"}
+{"event": "article_ok", "feed_id": "hacker-news-frontpage", "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished", "fetch_ms": 281, "extract_ms": 7, "ts": "2026-12-31T21:09:53Z"}
+{"event": "article_ok", "feed_id": "hacker-news-frontpage", "url": "https://orlp.net/blog/anchorsort/", "fetch_ms": 686, "extract_ms": 16, "ts": "2026-12-31T21:09:53Z"}
+{"event": "article_ok", "feed_id": "hacker-news-frontpage", "url": "https://river.ai/river-1-base", "fetch_ms": 151, "extract_ms": 29, "ts": "2026-12-31T21:09:54Z"}
+{"event": "article_ok", "feed_id": "hacker-news-frontpage", "url": "https://packages.ubuntu.com", "fetch_ms": 5126, "extract_ms": 15, "ts": "2026-12-31T21:09:59Z"}
+{"event": "article_ok", "feed_id": "hacker-news-frontpage", "url": "https://awfulaitools.com/blog", "fetch_ms": 91, "extract_ms": 18, "ts": "2026-12-31T21:09:59Z"}
+{"event": "article_ok", "feed_id": "sebastian-raschka", "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026", "fetch_ms": 38, "extract_ms": 52, "ts": "2026-12-31T21:09:59Z"}
+{"event": "article_ok", "feed_id": "mit-tech-review", "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/", "fetch_ms": 86, "extract_ms": 12, "ts": "2026-12-31T21:09:59Z"}
+{"event": "article_ok", "feed_id": "latent-space", "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/", "fetch_ms": 587, "extract_ms": 45, "ts": "2026-12-31T21:10:00Z"}
+{"event": "article_ok", "feed_id": "the-github-blog", "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/", "fetch_ms": 100, "extract_ms": 16, "ts": "2026-12-31T21:10:00Z"}
+{"event": "article_ok", "feed_id": "latent-space", "url": "https://latent.space/p/ainews-gemini-4-breach/", "fetch_ms": 572, "extract_ms": 48, "ts": "2026-12-31T21:10:00Z"}
+{"event": "article_ok", "feed_id": "mit-tech-review", "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/", "fetch_ms": 16, "extract_ms": 12, "ts": "2026-12-31T21:10:00Z"}
+{"event": "article_ok", "feed_id": "mit-tech-review", "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/", "fetch_ms": 16, "extract_ms": 17, "ts": "2026-12-31T21:10:00Z"}
+{"event": "story_duplicate", "feed_id": "mit-tech-review", "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/", "ts": "2026-12-31T21:10:00Z"}

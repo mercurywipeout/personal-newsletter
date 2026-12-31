@@ -1,25 +1,5 @@
 [
   {
-    "url": "https://latent.space/p/greptile/",
-    "date": "2026-12-24"
-  },
-  {
-    "url": "https://latent.space/p/ainews-agent-oversight/",
-    "date": "2026-12-24"
-  },
-  {
-    "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
-    "date": "2026-12-24"
-  },
-  {
-    "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-    "date": "2026-12-24"
-  },
-  {
-    "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
-    "date": "2026-12-24"
-  },
-  {
     "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
     "date": "2026-12-25"
   },
@@ -166,5 +146,33 @@
   {
     "url": "https://csrc.nist.gov/projects/crypto-transitions",
     "date": "2026-12-30"
+  },
+  {
+    "url": "https://river.ai/river-1-base",
+    "date": "2026-12-31"
+  },
+  {
+    "url": "https://awfulaitools.com/blog",
+    "date": "2026-12-31"
+  },
+  {
+    "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+    "date": "2026-12-31"
+  },
+  {
+    "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+    "date": "2026-12-31"
+  },
+  {
+    "url": "https://spacexsi.com/news/grok-5",
+    "date": "2026-12-31"
+  },
+  {
+    "url": "https://orlp.net/blog/anchorsort/",
+    "date": "2026-12-31"
+  },
+  {
+    "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+    "date": "2026-12-31"
   }
 ]
