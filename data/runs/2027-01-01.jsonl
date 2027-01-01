@@ -1,0 +1,60 @@
+{"event": "story_fetched", "feed_id": "simon-willison", "ts": "2027-01-01T21:32:38Z"}
+{"event": "story_fetched", "feed_id": "simon-willison", "ts": "2027-01-01T21:32:38Z"}
+{"event": "story_fetched", "feed_id": "simon-willison", "ts": "2027-01-01T21:32:38Z"}
+{"event": "story_fetched", "feed_id": "ars-technica-ai", "ts": "2027-01-01T21:32:38Z"}
+{"event": "story_fetched", "feed_id": "mit-tech-review", "ts": "2027-01-01T21:32:38Z"}
+{"event": "story_fetched", "feed_id": "mit-tech-review", "ts": "2027-01-01T21:32:38Z"}
+{"event": "story_fetched", "feed_id": "latent-space", "ts": "2027-01-01T21:32:38Z"}
+{"event": "story_fetched", "feed_id": "latent-space", "ts": "2027-01-01T21:32:38Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2027-01-01T21:32:38Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2027-01-01T21:32:38Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2027-01-01T21:32:38Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2027-01-01T21:32:38Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2027-01-01T21:32:38Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2027-01-01T21:32:38Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2027-01-01T21:32:38Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2027-01-01T21:32:38Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2027-01-01T21:32:38Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2027-01-01T21:32:38Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2027-01-01T21:32:38Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2027-01-01T21:32:38Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2027-01-01T21:32:38Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2027-01-01T21:32:38Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2027-01-01T21:32:38Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2027-01-01T21:32:38Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2027-01-01T21:32:38Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2027-01-01T21:32:38Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2027-01-01T21:32:38Z"}
+{"event": "story_fetched", "feed_id": "hacker-news-frontpage", "ts": "2027-01-01T21:32:38Z"}
+{"event": "story_passed", "feed_id": "simon-willison", "ts": "2027-01-01T21:32:38Z"}
+{"event": "story_passed", "feed_id": "simon-willison", "ts": "2027-01-01T21:32:38Z"}
+{"event": "story_passed", "feed_id": "simon-willison", "ts": "2027-01-01T21:32:38Z"}
+{"event": "story_passed", "feed_id": "ars-technica-ai", "ts": "2027-01-01T21:32:38Z"}
+{"event": "story_passed", "feed_id": "mit-tech-review", "ts": "2027-01-01T21:32:38Z"}
+{"event": "story_passed", "feed_id": "mit-tech-review", "ts": "2027-01-01T21:32:38Z"}
+{"event": "story_passed", "feed_id": "latent-space", "ts": "2027-01-01T21:32:38Z"}
+{"event": "story_passed", "feed_id": "latent-space", "ts": "2027-01-01T21:32:38Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2027-01-01T21:32:38Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2027-01-01T21:32:38Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2027-01-01T21:32:38Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2027-01-01T21:32:38Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2027-01-01T21:32:38Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2027-01-01T21:32:38Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2027-01-01T21:32:38Z"}
+{"event": "story_passed", "feed_id": "hacker-news-frontpage", "ts": "2027-01-01T21:32:38Z"}
+{"event": "article_ok", "feed_id": "hacker-news-frontpage", "url": "https://www.heliosinc.ai/engineer", "fetch_ms": 176, "extract_ms": 31, "ts": "2027-01-01T21:32:39Z"}
+{"event": "article_ok", "feed_id": "hacker-news-frontpage", "url": "https://arxiv.org/abs/2612.49265", "fetch_ms": 97, "extract_ms": 11, "ts": "2027-01-01T21:32:39Z"}
+{"event": "article_ok", "feed_id": "hacker-news-frontpage", "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/", "fetch_ms": 1288, "extract_ms": 10, "ts": "2027-01-01T21:32:40Z"}
+{"event": "article_ok", "feed_id": "hacker-news-frontpage", "url": "https://fil-c.org/legacy_capability_models", "fetch_ms": 213, "extract_ms": 17, "ts": "2027-01-01T21:32:40Z"}
+{"event": "article_ok", "feed_id": "hacker-news-frontpage", "url": "https://news.ycombinator.com/item?id=51150910", "fetch_ms": 275, "extract_ms": 29, "ts": "2027-01-01T21:32:40Z"}
+{"event": "article_ok", "feed_id": "hacker-news-frontpage", "url": "https://news.ycombinator.com/item?id=51150413", "fetch_ms": 100, "extract_ms": 30, "ts": "2027-01-01T21:32:41Z"}
+{"event": "article_ok", "feed_id": "hacker-news-frontpage", "url": "https://news.ycombinator.com/item?id=51149801", "fetch_ms": 41, "extract_ms": 37, "ts": "2027-01-01T21:32:41Z"}
+{"event": "article_ok", "feed_id": "ars-technica-ai", "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/", "fetch_ms": 152, "extract_ms": 31, "ts": "2027-01-01T21:32:41Z"}
+{"event": "article_ok", "feed_id": "mit-tech-review", "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/", "fetch_ms": 123, "extract_ms": 36, "ts": "2027-01-01T21:32:41Z"}
+{"event": "article_ok", "feed_id": "latent-space", "url": "https://latent.space/p/ainews-grok-5/", "fetch_ms": 518, "extract_ms": 55, "ts": "2027-01-01T21:32:42Z"}
+{"event": "article_ok", "feed_id": "simon-willison", "url": "https://simonwillison.net/2027/Jan/1/ben-collins/", "fetch_ms": 40, "extract_ms": 3, "ts": "2027-01-01T21:32:42Z"}
+{"event": "article_ok", "feed_id": "simon-willison", "url": "https://simonwillison.net/2026/Dec/31/unkernel/", "fetch_ms": 45, "extract_ms": 4, "ts": "2027-01-01T21:32:42Z"}
+{"event": "article_ok", "feed_id": "simon-willison", "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/", "fetch_ms": 39, "extract_ms": 4, "ts": "2027-01-01T21:32:42Z"}
+{"event": "article_ok", "feed_id": "latent-space", "url": "https://latent.space/p/2026-recap/", "fetch_ms": 133, "extract_ms": 13, "ts": "2027-01-01T21:32:42Z"}
+{"event": "article_ok", "feed_id": "mit-tech-review", "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/", "fetch_ms": 18, "extract_ms": 11, "ts": "2027-01-01T21:32:42Z"}
+{"event": "story_duplicate", "feed_id": "hacker-news-frontpage", "url": "https://fil-c.org/legacy_capability_models", "ts": "2027-01-01T21:32:42Z"}
